@@ -47,7 +47,7 @@ export default function Footer({ settings, footer, locations }: { settings: Glob
               {settings.nigeria_phone && <a className="mt-2 block" href={`tel:${settings.nigeria_phone.replace(/[^+\d]/g, "")}`}>Nigeria: {settings.nigeria_phone}</a>}
               {settings.canada_phone && <a className="mt-2 block" href={`tel:${settings.canada_phone.replace(/[^+\d]/g, "")}`}>Canada: {settings.canada_phone}</a>}
               {settings.uae_phone && <a className="mt-2 block" href={`tel:${settings.uae_phone.replace(/[^+\d]/g, "")}`}>UAE: {settings.uae_phone}</a>}
-              {nigeriaContact && <a className="mt-2 block" href={nigeriaContact.whatsappUrl} target="_blank" rel="noopener noreferrer">WhatsApp: {nigeriaContact.international}</a>}
+              {nigeriaContact && <a className="mt-2 block" href={nigeriaContact.whatsappUrl} target="_blank" rel="noopener noreferrer">WhatsApp (Nigeria): {nigeriaContact.international}</a>}
             </div>
             <div>
               {locations.filter((location) => location.client_facing).map((location) => <address key={location.slug} className="mb-3 not-italic"><strong className="text-white">{location.public_label ? `${location.city} ${location.public_label}` : location.name}</strong><br />{location.address}</address>)}

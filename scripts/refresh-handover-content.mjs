@@ -48,6 +48,12 @@ for (const slug of ["terms", "refund-policy"]) {
   const item = pages.find((entry) => entry.slug === slug);
   item.body = item.body.replace("Digital Products are not yet available for purchase; terms will be provided when products launch.", "Purchases through the dedicated Triumphal Lifetime Store are subject to the terms shown on that website before checkout.").replace("Digital-product sales are not currently active. Product-specific delivery and refund rules will be published only when products and the store phase are approved.", "For purchases through the dedicated Triumphal Lifetime Store, review the product-specific delivery and refund terms shown on that website before checkout.");
 }
+page("privacy");
+const privacy = pages.find((entry) => entry.slug === "privacy");
+privacy.body = privacy.body.replace(
+  "We may receive information you provide through enquiries, consultation requests and future recruitment forms, including contact details, service interests and messages. Do not send sensitive documents through the general enquiry form.",
+  "We may receive information you provide through enquiries, consultation requests, Foundation assistance requests and future recruitment forms, including contact details, service interests and messages. Foundation requests are used to review and respond to requests for assistance. Do not send identity documents, medical or financial records, passwords or other sensitive information through website forms. Submitting a Foundation request does not guarantee assistance."
+);
 await writeFile(file, JSON.stringify(pages, null, 2) + "\n");
 
 const markdownChanges = {

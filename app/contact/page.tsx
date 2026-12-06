@@ -74,7 +74,7 @@ export default async function ContactPage() {
                 aria-label={`WhatsApp Nigeria at ${nigeriaContact.display}`}
               >
                 <MessageCircle aria-hidden="true" size={17} />
-                WhatsApp: {nigeriaContact.international}
+                WhatsApp (Nigeria): {nigeriaContact.international}
               </a>
             ) : null}
 
