@@ -13,7 +13,8 @@ for (const page of pages.filter((item) => item.image?.startsWith("/"))) await ac
 assert(byKey.get("home").fields.process_items.includes("Consult | We take time") && byKey.get("home").fields.process_items.includes("Implement | We develop") && byKey.get("home").fields.process_items.includes("Support | We provide"), "Homepage three-step process is incomplete.");
 assert(byKey.get("hr-consulting").fields.services_items.split("\n").length === 9, "HR must have exactly nine approved services.");
 assert(byKey.get("education").fields.process_items.split("\n").length === 6, "Education must have exactly six approved stages.");
-assert(byKey.get("digital-products").fields.hero_eyebrow.toLowerCase().includes("coming soon"), "Digital Products must remain Coming Soon.");
+assert(byKey.get("digital-products").fields.cta_url === "https://triumphallifetimestore.com" && !/coming soon|under development/i.test(JSON.stringify(byKey.get("digital-products"))), "Digital Products must link to the operational Store without pre-launch copy.");
+assert(byKey.get("real-estate").fields.cta_url === "https://triumphallifetimerealestate.com", "Real Estate must link to the dedicated property website.");
 assert(byKey.get("career-services").fields.services_items.split("\n").length === 11, "Career Services must contain all eleven approved services.");
 assert(byKey.get("site-navigation").fields.division_items.split("\n").length === 7, "Navigation must contain seven divisions.");
 assert(byKey.get("real-estate").fields.disclaimer_body.includes("not guaranteed"), "Real Estate disclaimer is missing.");

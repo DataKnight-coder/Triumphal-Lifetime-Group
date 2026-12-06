@@ -1,8 +1,8 @@
 ---
-question: "What is the holiday-home or short-let service?"
+question: "Can I enquire about rental properties?"
 division: "real-estate"
 order: 5
 slug: "what-is-the-holiday-homes-short-let-service"
 ---
 
-We manage a curated portfolio of fully-serviced luxury apartments in Dubai available for short-term stays. Bookings are handled through our Nigerian office via WhatsApp, and payment is accepted in Naira or USD. Minimum stays typically start at 3 nights.
+Visit the dedicated real estate website to explore rental information and contact the property team to confirm current options and terms.

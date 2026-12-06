@@ -1,8 +1,8 @@
 ---
-question: "Will support be available after purchase?"
+question: "How can I get help with an order?"
 division: "digital-learning"
 order: 7
 slug: "will-digital-product-support-be-available"
 ---
 
-The support route and scope for each product will be stated before purchase. Customers will also be able to use the official contact page for order-related enquiries.
+Use the contact information provided by Triumphal Lifetime Store for questions about a product or an order.

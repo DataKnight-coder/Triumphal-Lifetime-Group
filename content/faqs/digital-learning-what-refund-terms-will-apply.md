@@ -1,8 +1,8 @@
 ---
-question: "What refund terms will apply?"
+question: "What refund terms apply?"
 division: "digital-learning"
 order: 6
 slug: "what-digital-product-refund-terms-will-apply"
 ---
 
-Product-specific refund and cancellation terms will be published before purchase and will reflect the product format and applicable consumer law.
+Review the applicable refund and cancellation terms on the Store before purchasing. Terms may depend on the product.

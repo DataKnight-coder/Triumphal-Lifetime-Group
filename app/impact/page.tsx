@@ -1,18 +1,20 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { getFoundationItems, getLeadershipProfiles, getPageContent } from "@/lib/wordpress/client";
+import { getFoundationItems, getGlobalSettings, getLeadershipProfiles, getPageContent } from "@/lib/wordpress/client";
 import { pageField, pageItems, pageMetadata } from "@/lib/wordpress/page-content";
+import FoundationRequestForm from "@/components/forms/FoundationRequestForm";
 
 export async function generateMetadata(): Promise<Metadata> {
   return pageMetadata(await getPageContent("foundation"), "/charity-foundation");
 }
 
 export default async function FoundationPage() {
-  const [page, items, leadership] = await Promise.all([
+  const [page, items, leadership, settings] = await Promise.all([
     getPageContent("foundation"),
     getFoundationItems(),
     getLeadershipProfiles(),
+    getGlobalSettings(),
   ]);
   const founder = leadership.find((profile) => profile.slug === "adekemi-arike-adedayo");
   const audiences = pageItems(page, "audience_items");
@@ -29,6 +31,7 @@ export default async function FoundationPage() {
               {pageField(page, "hero_title")}
             </h1>
             <p className="text-xl text-gray-800">{pageField(page, "hero_description")}</p>
+            <a href="#request-assistance" className="mt-8 inline-flex rounded-full bg-tlg-midnight px-8 py-4 text-xs font-bold uppercase tracking-widest text-white">Request Assistance</a>
           </div>
           {page.hero_image && (
             <div className="relative aspect-[4/3] overflow-hidden rounded-[28px]">
@@ -110,6 +113,14 @@ export default async function FoundationPage() {
           </section>
         );
       })}
+
+      <section id="request-assistance" className="scroll-mt-28 border-t border-tlg-stone bg-tlg-ivory py-20">
+        <div className="mx-auto max-w-[900px] px-6 md:px-12">
+          <h2 className="mb-4 font-serif text-3xl text-tlg-midnight md:text-5xl">Request Assistance</h2>
+          <p className="mb-10 text-gray-700">If you require assistance, please complete the form below. Our Foundation team will review your request and contact you where appropriate.</p>
+          <FoundationRequestForm siteKey={settings.turnstile_site_key} />
+        </div>
+      </section>
 
       <section className="bg-tlg-ivory py-20 text-center">
         <div className="mx-auto max-w-2xl px-6">

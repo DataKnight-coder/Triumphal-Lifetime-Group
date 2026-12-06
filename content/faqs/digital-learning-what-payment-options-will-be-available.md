@@ -1,8 +1,8 @@
 ---
-question: "What payment options will be available?"
+question: "What payment options are accepted?"
 division: "digital-learning"
 order: 4
 slug: "what-payment-options-will-be-available"
 ---
 
-Supported payment methods, currencies and any applicable charges will be published before the official launch.
+The available payment methods and currencies are shown during checkout on the Store. Review them before placing an order.

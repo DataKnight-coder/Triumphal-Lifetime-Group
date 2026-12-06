@@ -1,8 +1,8 @@
 ---
-question: "How will customers purchase digital products?"
+question: "How can I purchase products?"
 division: "digital-learning"
 order: 3
 slug: "how-will-customers-purchase-digital-products"
 ---
 
-Purchase instructions and a verified store link will be provided when the store launches. No active store link is displayed before that destination is confirmed.
+Visit https://triumphallifetimestore.com, choose an available product and follow the checkout instructions displayed there.

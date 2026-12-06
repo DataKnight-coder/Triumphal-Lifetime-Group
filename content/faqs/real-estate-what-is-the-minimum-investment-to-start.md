@@ -1,8 +1,8 @@
 ---
-question: "What is the minimum investment to start?"
+question: "How can I check current property prices?"
 division: "real-estate"
 order: 3
 slug: "what-is-the-minimum-investment-to-start"
 ---
 
-Fractional ownership shares in Dubai start from approximately $40,000 USD. Full property purchases begin from $240,000. Nigeria commercial properties are priced on application. Contact us with your budget and we will identify the most suitable opportunities.
+Property prices and availability can change. Check the dedicated real estate website and contact the property team for current information before making a decision.

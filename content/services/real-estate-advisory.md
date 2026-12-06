@@ -1,11 +1,11 @@
 ---
 title: "Real Estate"
 slug: "real-estate-advisory"
-short_description: "Supporting clients with residential and commercial property sourcing and transaction coordination."
+short_description: "Explore residential and commercial property opportunities through our dedicated UAE real estate website."
 featured_image: ""
 key_benefits: []
-cta_text: "Learn More"
-cta_url: "/real-estate-advisory"
+cta_text: "Explore Properties"
+cta_url: "https://triumphallifetimerealestate.com"
 display_order: 5
 division: "real-estate"
 status: "active"
@@ -14,4 +14,4 @@ entity_text: "Transactions facilitated through appropriately licensed real estat
 contact_text: ""
 ---
 
-Supporting clients with residential and commercial property sourcing and transaction coordination.
+Explore residential and commercial property opportunities through our dedicated UAE real estate website.

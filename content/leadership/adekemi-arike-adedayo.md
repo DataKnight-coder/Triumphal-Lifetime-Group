@@ -1,5 +1,5 @@
 ---
-name: "Adekemi Arike Adedayo"
+name: "Arike Adedayo"
 slug: "adekemi-arike-adedayo"
 job_title: "Founder and Group Chief Executive Officer"
 department: "Executive Leadership"
@@ -20,7 +20,7 @@ display_order: 1
 status: "active"
 ---
 
-Adekemi Arike Adedayo is the Founder and Group Chief Executive Officer of Triumphal Lifetime Group, providing strategic leadership and direction across the Group’s business and social-impact activities. She leads the Group’s vision for sustainable growth, innovation, and responsible business development.
+Arike Adedayo is the Founder and Group Chief Executive Officer of Triumphal Lifetime Group, providing strategic leadership and direction across the Group’s business and social-impact activities. She leads the Group’s vision for sustainable growth, innovation, and responsible business development.
 
 With extensive experience in business leadership and human resources consulting, she brings expertise in people management, organisational development, business strategy, and entrepreneurship. Her leadership approach focuses on building effective systems, developing people, strengthening organisations, and creating practical solutions that support businesses and communities.
 

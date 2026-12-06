@@ -1,8 +1,8 @@
 ---
-question: "When will the digital products launch?"
+question: "Is the Triumphal Lifetime Store open?"
 division: "digital-learning"
 order: 1
 slug: "when-will-digital-products-launch"
 ---
 
-The products are currently in development. Launch details will be published on this website and our official platforms when the store is ready.
+Yes. Browse the current selection of physical and digital products at https://triumphallifetimestore.com. Product availability is shown on the Store.
