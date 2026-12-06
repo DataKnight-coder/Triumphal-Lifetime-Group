@@ -63,6 +63,7 @@ import ServerFooter from "@/components/layout/ServerFooter";
 import CustomCursor from "@/components/ui/CustomCursor";
 import SmoothScroll from "@/components/layout/SmoothScroll";
 import PwaRegistry from "@/components/providers/PwaRegistry";
+import InteractionTracking from "@/components/providers/InteractionTracking";
 import BookingModal from "@/components/ui/BookingModal";
 
 export default async function RootLayout({
@@ -134,6 +135,7 @@ export default async function RootLayout({
  <SmoothScroll>
  <AnimationProvider>
  <PwaRegistry />
+ <InteractionTracking />
  <CustomCursor />
  <Header navigationLinks={pageLinks(navigation, "navigation_items")} divisionLinks={pageLinks(navigation, "division_items")} ctaText={pageField(navigation, "cta_text")} ctaUrl={pageField(navigation, "cta_url")} />
  <div id="main-content" tabIndex={-1} className="flex-1">
