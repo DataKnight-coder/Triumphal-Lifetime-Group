@@ -34,6 +34,11 @@
 }
 
 @layer utilities {
+  .foundation-bio p,
+  .foundation-bio li { color: rgba(255, 255, 255, 0.85); }
+  .foundation-bio h2,
+  .foundation-bio h3 { color: #fff; margin-top: 1.5rem; }
+  .foundation-bio ul { list-style: disc; padding-left: 1.25rem; margin-top: 0.75rem; }
   .text-balance {
     text-wrap: balance;
   }

@@ -230,7 +230,7 @@ export default function Header({ navigationLinks, divisionLinks, ctaText, ctaUrl
       {/* Mobile Menu Bottom Sheet */}
       <div 
         className={`fixed inset-x-0 bottom-0 z-50 bg-white/95 backdrop-blur-xl rounded-t-[40px] shadow-[0_-20px_40px_rgba(0,0,0,0.1)] transition-transform duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] xl:hidden max-h-[85dvh] flex flex-col ${
-          mobileMenuOpen ? "translate-y-0" : "translate-y-full"
+          mobileMenuOpen ? "translate-y-0 visible" : "translate-y-full invisible"
         }`}
         role="dialog"
         aria-modal="true"

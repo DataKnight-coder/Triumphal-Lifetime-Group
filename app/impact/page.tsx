@@ -84,7 +84,7 @@ export default async function FoundationPage() {
               <h2 className="mb-2 mt-4 font-serif text-3xl text-white">{founder.name}</h2>
               <p className="mb-5 text-sm text-white/70">{founder.job_title}</p>
               <div
-                className="text-sm leading-relaxed text-white/85"
+                className="foundation-bio text-sm leading-relaxed text-white/85"
                 dangerouslySetInnerHTML={{ __html: founder.content }}
               />
             </div>
